@@ -1,0 +1,5 @@
+from .discriminator_stylegan import Discriminator as StyleGANDiscriminator
+from .discriminator_patchgan import NLayerDiscriminator as PatchGANDiscriminator
+from .discriminator_patchgan_maskbit import NLayerDiscriminator as PatchGANMaskBitDiscriminator
+from .discriminator_patchgan_maskbit import DualStreamDiscriminator as DualPatchGANMaskBitDiscriminator
+from .discriminator_dino import DinoDisc as DinoDiscriminator
